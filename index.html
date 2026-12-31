@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac App Global – Mobile apps for Android</title>
+<meta name="description" content="Mac App Global is an independent developer of practical mobile apps for Android phones and tablets.">
+<style>
+  :root{
+    --bg:#f6f4f1; --surface:#ffffff; --text:#1d2433; --muted:#586073; --line:#ddd9d2;
+    --navy:#1b2a4a; --on-navy:#f4f1ec; --on-navy-muted:#b9c2d6; --coral:#c2432a; --coral-soft:#ffb09c;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#11151e; --surface:#1a202d; --text:#eceae6; --muted:#a3abbc; --line:#2c3445;
+           --navy:#1f3054; --coral:#ff8a6e; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{margin:0;background:var(--bg);color:var(--text);line-height:1.65;
+       font-family:"Trebuchet MS","Segoe UI",Roboto,Arial,sans-serif}
+  h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+  a{color:inherit}
+  a:focus-visible{outline:3px solid var(--coral-soft);outline-offset:3px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+  .band{background:var(--navy);color:var(--on-navy)}
+  .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding:22px 0}
+  .name{font-weight:700;font-size:1.15rem;text-decoration:none}
+  .bar nav{display:flex;flex-wrap:wrap;gap:6px 24px}
+  .bar nav a{color:var(--on-navy-muted);text-decoration:none;font-size:.97rem;padding:4px 0}
+  .bar nav a:hover{color:var(--on-navy);text-decoration:underline;text-underline-offset:5px}
+
+  .intro{padding:72px 0 88px}
+  .intro h1{font-size:clamp(2.3rem,6.2vw,4.2rem);max-width:15ch}
+  .intro p{max-width:54ch;margin:24px 0 32px;color:var(--on-navy-muted);font-size:1.12rem}
+  .btn{display:inline-block;background:var(--coral-soft);color:#1b2a4a;font-weight:700;
+       text-decoration:none;padding:13px 24px;border-radius:6px}
+  .btn:hover{background:#ffc4b5}
+
+  section{padding:72px 0}
+  section h2{font-size:clamp(1.6rem,3.6vw,2.3rem)}
+  .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:24px 56px}
+  .split p{margin:0 0 16px;max-width:62ch}
+  .split p:last-child{margin-bottom:0}
+  @media (max-width:760px){ .split{grid-template-columns:1fr} }
+
+  dl{margin:0;border-top:1px solid var(--line)}
+  dl div{padding:20px 0;border-bottom:1px solid var(--line)}
+  dt{font-weight:700;font-size:1.08rem}
+  dd{margin:4px 0 0;color:var(--muted);max-width:62ch}
+
+  .help{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .mail{font-size:clamp(1.05rem,4.4vw,1.5rem);font-weight:700;color:var(--coral);overflow-wrap:anywhere}
+
+  footer{padding:32px 0;color:var(--muted);font-size:.95rem}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+</style>
+</head>
+<body>
+
+<div class="band">
+  <div class="wrap">
+    <header class="bar">
+      <a href="#" class="name">Mac App Global</a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#approach">Our approach</a>
+        <a href="#support">Support</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </header>
+    <div class="intro">
+      <h1>Practical apps for the phone you already have.</h1>
+      <p>Mac App Global is an independent developer of mobile apps for Android. We make tools that open quickly, explain themselves and do the job you installed them for.</p>
+      <a class="btn" href="#support">Get support</a>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="about">
+    <div class="wrap split">
+      <h2>About us</h2>
+      <div>
+        <p>We design, build and maintain our own apps and publish them on Google Play. Each one starts with a single everyday task and stays focused on it.</p>
+        <p>Our apps are free to download and supported by advertising, which lets us keep them available to as many people as possible.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" style="padding-top:0">
+    <div class="wrap split">
+      <h2>Our approach</h2>
+      <dl>
+        <div><dt>One clear purpose</dt><dd>An app should be easy to describe in a sentence and easy to use without a guide.</dd></div>
+        <div><dt>Made for everyday phones</dt><dd>We keep our apps light, so they stay comfortable to use on modest devices too.</dd></div>
+        <div><dt>Open about data</dt><dd>Our <a href="privacy-policy.html">Privacy Policy</a> explains what information is collected and how it is used.</dd></div>
+        <div><dt>Shaped by feedback</dt><dd>Reports and suggestions from users help us decide what to fix and improve next.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="support" class="help">
+    <div class="wrap split">
+      <h2>Support</h2>
+      <div>
+        <p>Found a problem or have a suggestion? Email us with the name of the app, your phone model and a short description of what happened.</p>
+        <p><a class="mail" href="mailto:vandrerobert57@gmail.com">vandrerobert57@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Mac App Global</span>
+    <a href="privacy-policy.html">Privacy Policy</a>
+  </div>
+</footer>
+
+</body>
+</html>
